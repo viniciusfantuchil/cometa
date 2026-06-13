@@ -32,7 +32,7 @@ Pacotes futuros: `cometa_bringup`, `cometa_gazebo`, `cometa_perception`,
 
 ## Como rodar (M0)
 ```bash
-git clone git@github.com:SEU_USUARIO/cometa.git ~/cometa_ws
+git clone git@github.com:viniciusfantuchil/cometa.git ~/cometa_ws
 cd ~/cometa_ws
 colcon build
 source install/setup.bash
