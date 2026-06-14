@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<robot name="cometa" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- ===================== Parâmetros (fonte única de verdade) ===================== -->
+  <!-- Chassi -->
+  <xacro:property name="chassis_length" value="0.30"/>   <!-- X, metros -->
+  <xacro:property name="chassis_width"  value="0.20"/>   <!-- Y, metros -->
+  <xacro:property name="chassis_height" value="0.10"/>   <!-- Z, metros -->
+  <xacro:property name="chassis_mass"   value="3.0"/>    <!-- kg -->
+
+  <!-- Rodas de tração -->
+  <xacro:property name="wheel_radius"     value="0.05"/> <!-- m -->
+  <xacro:property name="wheel_width"      value="0.04"/> <!-- m -->
+  <xacro:property name="wheel_mass"       value="0.3"/>  <!-- kg cada -->
+  <xacro:property name="wheel_separation" value="0.24"/> <!-- m, centro a centro -->
+
+  <!-- Roda boba -->
+  <xacro:property name="caster_radius" value="0.025"/>   <!-- m -->
+
+  <!-- ===================== Includes ===================== -->
+  <xacro:include filename="materials.xacro"/>
+  <xacro:include filename="inertials.xacro"/>
+  <xacro:include filename="cometa_base.xacro"/>
+
+</robot>

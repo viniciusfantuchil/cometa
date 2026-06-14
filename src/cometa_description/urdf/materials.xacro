@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <material name="cometa_blue">
+    <color rgba="0.2 0.4 0.8 1.0"/>
+  </material>
+
+  <material name="cometa_dark">
+    <color rgba="0.1 0.1 0.1 1.0"/>
+  </material>
+
+  <material name="cometa_white">
+    <color rgba="0.9 0.9 0.9 1.0"/>
+  </material>
+
+</robot>
